@@ -20,7 +20,7 @@ def create_dict():
     
     return students
 
-def dict_add_upadate(): # Bracket assignment & update().
+def dict_add_update(): # Bracket assignment & update().
     
     student = {
         "name": "Ali",
