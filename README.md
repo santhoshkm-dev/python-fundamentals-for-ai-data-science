@@ -1,5 +1,6 @@
 # Python Fundamentals for AI & Data Science
 
+Use online platform to practice a foundations of AI & DS with google colab.
 A hands-on Python practice repository covering the four core collection
 data types: **Lists, Tuples, Sets, and Dictionaries**.
 
@@ -178,6 +179,10 @@ with Python.
 
 This is primarily a personal learning repository. Suggestions,
 corrections, and constructive feedback are welcome.
+
+Santhosh KM
+
+BCA Student | Aspiring Backend Developer | AI & Data Science Learner
 
 ------------------------------------------------------------------------
 
